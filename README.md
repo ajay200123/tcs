@@ -171,7 +171,7 @@ Q83:
 ```python
 for i in range(3):
     print(i)
-
+```
 Output:
 0 1 2
 
@@ -179,80 +179,99 @@ Q84. Even check → n % 2 == 0
 Q85. Reverse string → s[::-1]
 Q86. Max → max(arr)
 
-💻 PART B: ADVANCED SECTION
+# 💻 PART B: ADVANCED SECTION
 
-🧠 5. ADVANCED REASONING
-✔ Profit & Loss
-✔ Ratio problems
-✔ Tables & charts
-✔ Logical puzzles
+---
 
-💻 6. CODING QUESTIONS
+# 🧠 5. ADVANCED REASONING
 
-Fibonacci Series
-n = int(input())
-a, b = 0, 1
+✔ Profit & Loss  
+✔ Ratio problems  
+✔ Tables & charts  
+✔ Logical puzzles  
 
-for i in range(n):
-    print(a, end=" ")
-    a, b = b, a + b
+---
 
+# 💻 6. CODING QUESTIONS
 
-Second Largest
-arr = list(map(int, input().split()))
-arr = list(set(arr))
-arr.sort()
-print(arr[-2])
+## Fibonacci Series
+```python
+    n = int(input())
+    a, b = 0, 1
 
+    for i in range(n):
+        print(a, end=" ")
+        a, b = b, a + b
+```
+---
 
-Count >= 50
-n = int(input())
-arr = list(map(int, input().split()))
+## Second Largest
+```python
+    arr = list(map(int, input().split()))
+    arr = list(set(arr))
+    arr.sort()
+    print(arr[-2])
+```
+---
 
-count = 0
-for x in arr:
-    if x >= 50:
-        count += 1
+## Count >= 50
+```python
+    n = int(input())
+    arr = list(map(int, input().split()))
 
-print(count)
+    count = 0
+    for x in arr:
+        if x >= 50:
+            count += 1
 
+    print(count)
+```
+---
 
-XOR Unique
-arr = list(map(int, input().split()))
-res = 0
+## XOR Unique
+```python
+    arr = list(map(int, input().split()))
+    res = 0
 
-for i in arr:
-    res ^= i
+    for i in arr:
+        res ^= i
 
-print(res)
+    print(res)
+```
+---
 
+## Missing Number
+```python
+    arr = list(map(int, input().split()))
+    n = len(arr) + 1
 
-Missing Number
-arr = list(map(int, input().split()))
-n = len(arr) + 1
+    print(n * (n + 1) // 2 - sum(arr))
+```
+---
 
-print(n*(n+1)//2 - sum(arr))
+## Even Sum
+```python
+    arr = list(map(int, input().split()))
+    print(sum(x for x in arr if x % 2 == 0))
+```
+---
 
+# 📊 CORE PATTERNS (TCS IMPORTANT)
 
-Even Sum
-arr = list(map(int, input().split()))
-print(sum(x for x in arr if x % 2 == 0))
+| Pattern     | Meaning         |
+|------------|-----------------|
+| Array      | Group data      |
+| String     | Text data       |
+| XOR        | Unique element  |
+| Fibonacci  | Step dependency |
+| Prefix Sum | Range queries   |
 
+---
 
-📊 CORE PATTERNS (TCS IMPORTANT)
+# 🚀 FINAL INSIGHT
 
-Pattern        Meaning
-Array          Group data
-String         Text data
-XOR            Unique element
-Fibonacci      Step dependency
-Prefix Sum     Range queries
-
-
-🚀 FINAL INSIGHT
-
-✔ Arrays → 40%
-✔ Strings → 25%
-✔ XOR → 10%
-✔ Fibonacci → 15%
+✔ Arrays → 40%  
+✔ Strings → 25%  
+✔ XOR → 10%  
+✔ Fibonacci → 15%  
 ✔ Prefix Sum → 10%
